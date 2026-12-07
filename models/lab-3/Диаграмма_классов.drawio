@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net"><diagram id="classes" name="ЛР 3 • Диаграмма классов">
+    <mxGraphModel page="1" pageWidth="960" pageHeight="500">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" value="Клиент&#10;Название&#10;Вид собственности&#10;Адрес&#10;Телефон&#10;Контактное лицо" vertex="1" parent="1" style="align=left;spacingLeft=12;verticalAlign=middle;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="15" y="43" width="235" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="type" value="Вид кредита&#10;Название&#10;Условия получения&#10;Процентная ставка&#10;Срок возврата" vertex="1" parent="1" style="align=left;spacingLeft=12;verticalAlign=middle;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="15" y="281" width="235" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="loan" value="Кредит&#10;Сумма&#10;Дата выдачи&#10;Плановая дата возврата" vertex="1" parent="1" style="align=left;spacingLeft=12;verticalAlign=middle;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="335" y="140" width="282" height="207" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" value="Погашение&#10;Сумма платежа&#10;Дата платежа" vertex="1" parent="1" style="align=left;spacingLeft=12;verticalAlign=middle;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="705" y="43" width="235" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="fine" value="Штраф&#10;Сумма штрафа&#10;Дата начисления" vertex="1" parent="1" style="align=left;spacingLeft=12;verticalAlign=middle;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="705" y="281" width="235" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" edge="1" parent="1" source="client" target="loan" style="exitX=1.0;exitY=0.297029702970297;exitPerimeter=0;entryX=0.0;entryY=0.21739130434782608;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="288" y="103" />
+              <mxPoint x="288" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mclientloan0" value="1" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="246" y="79" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mclientloan1" value="0..*" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="299" y="161" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="type" target="loan" style="exitX=1.0;exitY=0.3891891891891892;exitPerimeter=0;entryX=0.0;entryY=0.7439613526570048;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="288" y="353" />
+              <mxPoint x="288" y="294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtypeloan0" value="1" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="246" y="329" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mtypeloan1" value="0..*" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="299" y="270" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" edge="1" parent="1" source="loan" target="payment" style="exitX=1.0;exitY=0.21739130434782608;exitPerimeter=0;entryX=0.0;entryY=0.36363636363636365;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="659" y="185" />
+              <mxPoint x="659" y="103" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mloanpayment0" value="1" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="615" y="161" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mloanpayment1" value="0..*" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="668" y="79" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="" edge="1" parent="1" source="loan" target="fine" style="exitX=1.0;exitY=0.7439613526570048;exitPerimeter=0;entryX=0.0;entryY=0.43636363636363634;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="659" y="294" />
+              <mxPoint x="659" y="353" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mloanfine0" value="1" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="615" y="270" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mloanfine1" value="0..*" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="668" y="329" width="32" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

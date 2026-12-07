@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net"><diagram id="context" name="ЛР 3 • Внешние участники">
+    <mxGraphModel page="1" pageWidth="960" pageHeight="255">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" value="Клиент&#10;(юридическое лицо)" vertex="1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="45" y="67" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dept" value="Кредитный отдел&#10;коммерческого банка" vertex="1" parent="1" style="fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="338" y="75" width="280" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="center" value="Информационно-&#10;аналитический центр" vertex="1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="742" y="67" width="200" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="Сведения о клиенте" edge="1" parent="1" source="client" target="dept" style="exitX=0.61875;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.24242424242424243;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="Сведения о кредите" edge="1" parent="1" source="dept" target="client" style="exitX=0.0;exitY=0.8080808080808081;exitPerimeter=0;entryX=0.5875;entryY=0.953125;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="155" />
+              <mxPoint x="180" y="128" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="Отчёт о кредитах" edge="1" parent="1" source="dept" target="center" style="exitX=1.0;exitY=0.24242424242424243;exitPerimeter=0;entryX=0.405;entryY=0.5;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

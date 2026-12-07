@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net"><diagram id="usecase" name="ЛР 3 • Диаграмма прецедентов">
+    <mxGraphModel page="1" pageWidth="960" pageHeight="533">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="ИС кредитного отдела" vertex="1" parent="1" style="verticalAlign=top;spacingTop=8;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="245" y="15" width="470" height="495" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" value="Сотрудник&#10;кредитного отдела" vertex="1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="20" y="154" width="180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="analyst" value="Аналитик банка" vertex="1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="750" y="394" width="185" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="register" value="Зарегистрировать клиента" vertex="1" parent="1" style="ellipse;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="323" y="62" width="310" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="staff" target="register" style="exitX=0.6055555555555555;exitY=0.49230769230769234;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="issue" value="Зарегистрировать выдачу" vertex="1" parent="1" style="ellipse;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="323" y="148" width="310" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" edge="1" parent="1" source="staff" target="issue" style="exitX=0.6055555555555555;exitY=0.49230769230769234;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" value="Зарегистрировать погашение" vertex="1" parent="1" style="ellipse;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="323" y="234" width="310" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="staff" target="payment" style="exitX=0.6055555555555555;exitY=0.49230769230769234;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fine" value="Проверить просрочку&#10;и начислить штраф" vertex="1" parent="1" style="ellipse;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="323" y="320" width="310" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="" edge="1" parent="1" source="staff" target="fine" style="exitX=0.6055555555555555;exitY=0.49230769230769234;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="report" value="Сформировать отчёт&#10;за период" vertex="1" parent="1" style="ellipse;fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="323" y="406" width="310" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" edge="1" parent="1" source="analyst" target="report" style="exitX=0.4;exitY=0.49230769230769234;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;endArrow=none;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

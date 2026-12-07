@@ -1,0 +1,9 @@
+.DS_Store
+.vs/
+bin/
+obj/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+~$*

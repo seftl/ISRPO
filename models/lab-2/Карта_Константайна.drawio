@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net"><diagram id="modules" name="ЛР 2 • Карта Константайна">
+    <mxGraphModel page="1" pageWidth="960" pageHeight="505">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="main" value="Управление операциями&#10;кредитного отдела" vertex="1" parent="1" style="fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="330" y="30" width="300" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="clients" value="Регистрация&#10;клиента" vertex="1" parent="1" style="fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="12" y="233" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" edge="1" parent="1" source="main" target="clients" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ioclients" value="○ ↓ данные клиента&#10;○ ↑ ID клиента" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="12" y="303" width="170" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="issue" value="Учёт выдачи&#10;кредита" vertex="1" parent="1" style="fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="202" y="233" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" edge="1" parent="1" source="main" target="issue" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ioissue" value="○ ↓ данные выдачи&#10;○ ↑ ID кредита" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="202" y="303" width="170" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="pay" value="Учёт&#10;погашения" vertex="1" parent="1" style="fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="392" y="233" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="main" target="pay" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iopay" value="○ ↓ данные платежа&#10;○ ↑ ID платежа" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="392" y="303" width="170" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="fines" value="Контроль&#10;просрочки" vertex="1" parent="1" style="fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="582" y="233" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" edge="1" parent="1" source="main" target="fines" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iofines" value="○ ↓ дата проверки&#10;○ ↑ начисления" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="582" y="303" width="170" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="report" value="Формирование&#10;отчёта" vertex="1" parent="1" style="fillColor=#f1f6fb;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="772" y="233" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="" edge="1" parent="1" source="main" target="report" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;endArrow=block;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=17;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ioreport" value="○ ↓ период отчёта&#10;○ ↑ показатели" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="772" y="303" width="170" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Ромб — выбор одного вызова по команде сотрудника&#10;Стрелка — вызов модуля   •   ○ — параметр данных&#10;↓ — вход модуля   •   ↑ — результат модуля" vertex="1" parent="1" style="strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fontSize=20;fontFamily=Arial;strokeWidth=2;">
+          <mxGeometry x="52" y="375" width="856" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="selection" vertex="1" parent="1" style="rhombus;fillColor=#ffffff;strokeWidth=2;">
+          <mxGeometry x="472" y="92" width="16" height="16" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

@@ -19,7 +19,7 @@ ctest --test-dir build/cmake -C Release --output-on-failure
 Скачайте архив исходников OpenCV 4.x и распакуйте в каталог `opencv-src`. Ниже сборка нужных модулей. Для Visual Studio выберите x64.
 
 ```bash
-cmake -S opencv-src -B build/opencv -DCMAKE_BUILD_TYPE=Release -DBUILD_LIST=core,imgproc,imgcodecs,objdetect -DBUILD_TESTS=OFF -DBUILD_PERF_TESTS=OFF -DBUILD_EXAMPLES=OFF -DBUILD_opencv_apps=OFF
+cmake -S opencv-src -B build/opencv -DCMAKE_BUILD_TYPE=Release -DBUILD_LIST=core,imgproc,imgcodecs,objdetect -DBUILD_TESTS=OFF -DBUILD_PERF_TESTS=OFF -DBUILD_EXAMPLES=OFF -DBUILD_opencv_apps=OFF -DWITH_PROTOBUF=OFF
 cmake --build build/opencv --config Release
 cmake --install build/opencv --config Release --prefix "$PWD/build/opencv-install"
 ```
